@@ -8,6 +8,11 @@
 
 <!--END_BANNER_IMAGE-->
 
+> [!NOTE]
+> **OpenVidu fork, kept for old releases.** This repository exists to support OpenVidu Meet 3.9 and 3.10, which pin
+> the `v2.23.0-openvidu.1` to `v2.25.0-openvidu.1` tags and branches (livekit/client-sdk-js#2096). Later releases of
+> OpenVidu Meet use `livekit-client` from npm. Do not delete these branches or tags.
+
 # JavaScript/TypeScript client SDK for LiveKit
 
 <!--BEGIN_DESCRIPTION-->
